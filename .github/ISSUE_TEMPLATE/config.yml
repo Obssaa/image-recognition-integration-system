@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: IRIS Community Discussions
+    url: https://github.com/oss-slu/image-recognition-integration-system/discussions
+    about: Please ask and answer questions here before opening an issue.
