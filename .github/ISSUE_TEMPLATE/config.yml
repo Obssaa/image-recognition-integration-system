@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Discussions
+    url: https://github.com/oss-slu/image-recognition-integration-system/discussions
+    about: Ask questions, share ideas, or get help from the community
+  - name: 📖 Documentation
+    url: https://github.com/oss-slu/image-recognition-integration-system#readme
+    about: Check the README and documentation before reporting issues
+  - name: 🔧 Contributing Guide
+    url: https://github.com/oss-slu/image-recognition-integration-system/blob/main/CONTRIBUTING.md
+    about: Learn how to contribute to IRIS development
