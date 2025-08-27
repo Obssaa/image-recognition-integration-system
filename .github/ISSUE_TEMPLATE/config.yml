@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🚀 Feature Discussion
+    url: https://github.com/oss-slu/image-recognition-integration-system/discussions/categories/ideas
+    about: Discuss new feature ideas with the community before creating a feature request
+  - name: 💬 Community Support
+    url: https://github.com/oss-slu/image-recognition-integration-system/discussions/categories/q-a
+    about: Ask questions and get help from the community
+  - name: 📖 Documentation
+    url: https://github.com/oss-slu/image-recognition-integration-system/blob/main/README.md
+    about: Check out our documentation for setup and usage guides
+  - name: 🔒 Security Policy
+    url: https://github.com/oss-slu/image-recognition-integration-system/security/policy
+    about: View our security policy for reporting vulnerabilities
